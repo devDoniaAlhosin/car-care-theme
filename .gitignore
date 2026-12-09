@@ -1,0 +1,10 @@
+/vendor/
+/node_modules/
+/assets/src/**/*.map
+.DS_Store
+Thumbs.db
+*.log
+.phpunit.result.cache
+.idea/
+.vscode/
+*.zip

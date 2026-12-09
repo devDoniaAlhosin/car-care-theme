@@ -1,0 +1,38 @@
+/**
+ * Card component pack — consumes global tokens only.
+ */
+
+.solarpro-card {
+	background: color-mix(in srgb, var(--solarpro-color-white) 88%, var(--solarpro-color-sand));
+	border: 1px solid color-mix(in srgb, var(--solarpro-color-slate) 12%, transparent);
+	border-radius: calc(var(--solarpro-radius) * 2);
+	box-shadow: 0 12px 30px color-mix(in srgb, var(--solarpro-color-ink) 6%, transparent);
+	transition: transform 180ms ease, box-shadow 180ms ease;
+}
+
+.solarpro-card:hover {
+	transform: translateY(-2px);
+	box-shadow: 0 18px 36px color-mix(in srgb, var(--solarpro-color-ink) 10%, transparent);
+}
+
+.solarpro-card .wp-block-post-title a {
+	text-decoration: none;
+	color: var(--solarpro-color-ink);
+	font-family: var(--solarpro-font-display);
+}
+
+.solarpro-card .wp-block-post-title a:hover,
+.solarpro-card .wp-block-post-title a:focus-visible {
+	color: var(--solarpro-color-sky);
+}
+
+.solarpro-card .wp-block-post-excerpt {
+	color: var(--solarpro-color-muted);
+}
+
+.solarpro-card .wp-block-post-featured-image img {
+	border-radius: var(--solarpro-radius);
+	width: 100%;
+	height: auto;
+	display: block;
+}

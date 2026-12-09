@@ -1,0 +1,22 @@
+{
+	"name": "solarpro-theme",
+	"version": "1.0.0",
+	"private": true,
+	"description": "SolarPro WordPress block theme assets",
+	"scripts": {
+		"start": "wp-scripts start assets/src/js/app.js --output-path=assets/dist/js",
+		"build:js": "wp-scripts build assets/src/js/app.js --output-path=assets/dist/js",
+		"build:css": "sass assets/src/scss/global.scss:assets/dist/css/global.css assets/src/scss/components/card.scss:assets/dist/css/components/card.css --style=expanded --no-source-map",
+		"build": "npm run build:css && npm run build:js",
+		"watch:css": "sass --watch assets/src/scss/global.scss:assets/dist/css/global.css assets/src/scss/components/card.scss:assets/dist/css/components/card.css --style=expanded --no-source-map",
+		"lint:js": "wp-scripts lint-js assets/src/js",
+		"packages-update": "wp-scripts packages-update"
+	},
+	"devDependencies": {
+		"@wordpress/scripts": "^30.0.0",
+		"sass": "^1.80.0"
+	},
+	"engines": {
+		"node": ">=18"
+	}
+}

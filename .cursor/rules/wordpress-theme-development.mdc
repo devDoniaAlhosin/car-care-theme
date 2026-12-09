@@ -1,0 +1,35 @@
+---
+description: Greenfield WordPress theme development standards
+globs: wp-content/themes/**/*
+alwaysApply: false
+---
+
+# WordPress theme development (greenfield)
+
+## Stack
+- PHP 8.1+ with `declare(strict_types=1);` in class files
+- WordPress 6.4+, Composer PSR-4, npm + `@wordpress/scripts`
+- Prefix: namespace `ThemeName\`, hooks/options/CSS `themename_`
+- No jQuery for new code unless a dependency requires it
+
+## Layout
+```
+inc/Core|Setup|Assets|Blocks|Security|Performance|Helpers
+assets/src → assets/dist
+parts/ templates/ patterns/ blocks/
+functions.php  # bootstrap only
+theme.json + style.css header
+```
+
+## Practices
+- Prefer core APIs over custom frameworks
+- Register blocks/sections via APIs — do not grow giant switches
+- CPTs / durable business logic → companion plugin unless explicitly theme-owned
+- Self-host fonts (WOFF2, `font-display: swap`); `wp_get_attachment_image()`
+- Bound queries; avoid N+1; Object Cache for expensive lookups
+
+## Example boot
+```php
+require __DIR__ . '/vendor/autoload.php';
+( new ThemeName\Core\Theme() )->boot();
+```

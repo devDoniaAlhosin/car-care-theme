@@ -1,0 +1,88 @@
+/**
+ * SolarPro global tokens + base.
+ * Components should consume these variables — do not hard-code brand values.
+ */
+
+:root {
+	--solarpro-color-ink: var(--wp--preset--color--ink, #0b1f2a);
+	--solarpro-color-slate: var(--wp--preset--color--slate, #1f3a4a);
+	--solarpro-color-sand: var(--wp--preset--color--sand, #f3efe6);
+	--solarpro-color-sun: var(--wp--preset--color--sun, #e8a317);
+	--solarpro-color-solar: var(--wp--preset--color--solar, #f5c542);
+	--solarpro-color-sky: var(--wp--preset--color--sky, #2a7f9e);
+	--solarpro-color-white: var(--wp--preset--color--white, #ffffff);
+	--solarpro-color-muted: var(--wp--preset--color--muted, #5c7380);
+
+	--solarpro-font-display: var(--wp--preset--font-family--display, "Fraunces", "Palatino Linotype", Palatino, serif);
+	--solarpro-font-body: var(--wp--preset--font-family--body, "Source Sans 3", "Segoe UI", sans-serif);
+
+	--solarpro-space-xs: var(--wp--preset--spacing--xs, 0.5rem);
+	--solarpro-space-sm: var(--wp--preset--spacing--sm, 1rem);
+	--solarpro-space-md: var(--wp--preset--spacing--md, 1.5rem);
+	--solarpro-space-lg: var(--wp--preset--spacing--lg, 2.5rem);
+	--solarpro-space-xl: var(--wp--preset--spacing--xl, 4rem);
+
+	--solarpro-radius: 0.25rem;
+	--solarpro-focus: 0 0 0 3px color-mix(in srgb, var(--solarpro-color-sun) 65%, transparent);
+}
+
+/* Optional self-hosted fonts — drop WOFF2 into assets/dist/fonts/ then uncomment.
+@font-face {
+	font-family: "Fraunces";
+	src: url("../fonts/fraunces-variable.woff2") format("woff2");
+	font-weight: 500 700;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: "Source Sans 3";
+	src: url("../fonts/source-sans-3-variable.woff2") format("woff2");
+	font-weight: 400 700;
+	font-style: normal;
+	font-display: swap;
+}
+*/
+
+html {
+	scroll-behavior: smooth;
+}
+
+body {
+	font-family: var(--solarpro-font-body);
+	background:
+		radial-gradient(1200px 600px at 10% -10%, color-mix(in srgb, var(--solarpro-color-solar) 22%, transparent), transparent 60%),
+		radial-gradient(900px 500px at 100% 0%, color-mix(in srgb, var(--solarpro-color-sky) 18%, transparent), transparent 55%),
+		var(--solarpro-color-sand);
+	color: var(--solarpro-color-ink);
+}
+
+a:focus-visible,
+button:focus-visible,
+.wp-block-navigation a:focus-visible,
+.wp-element-button:focus-visible {
+	outline: none;
+	box-shadow: var(--solarpro-focus);
+}
+
+.solarpro-skip-link {
+	position: absolute;
+	left: var(--solarpro-space-sm);
+	top: -100px;
+	z-index: 100000;
+	padding: var(--solarpro-space-xs) var(--solarpro-space-sm);
+	background: var(--solarpro-color-sun);
+	color: var(--solarpro-color-ink);
+	font-weight: 600;
+	text-decoration: none;
+	border-radius: var(--solarpro-radius);
+}
+
+.solarpro-skip-link:focus {
+	top: var(--solarpro-space-sm);
+}
+
+.wp-site-blocks {
+	padding-left: 0;
+	padding-right: 0;
+}

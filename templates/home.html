@@ -1,0 +1,52 @@
+<!-- wp:template-part {"slug":"header","tagName":"header"} /-->
+
+<!-- wp:group {"tagName":"main","align":"full","style":{"spacing":{"margin":{"top":"0","bottom":"0"},"padding":{"top":"0","bottom":"0"}}},"layout":{"type":"constrained"}} -->
+<main class="wp-block-group alignfull" style="margin-top:0;margin-bottom:0;padding-top:0;padding-bottom:0">
+	<!-- wp:cover {"dimRatio":50,"overlayColor":"ink","isUserOverlayColor":true,"minHeight":72,"minHeightUnit":"vh","align":"full","style":{"spacing":{"padding":{"top":"var:preset|spacing|2xl","bottom":"var:preset|spacing|2xl"}}}} -->
+	<div class="wp-block-cover alignfull" style="padding-top:var(--wp--preset--spacing--2xl);padding-bottom:var(--wp--preset--spacing--2xl);min-height:72vh">
+		<span aria-hidden="true" class="wp-block-cover__background has-ink-background-color has-background-dim"></span>
+		<div class="wp-block-cover__inner-container">
+			<!-- wp:group {"layout":{"type":"constrained","contentSize":"720px"}} -->
+			<div class="wp-block-group">
+				<!-- wp:site-title {"level":1,"textAlign":"left","style":{"typography":{"fontSize":"var:preset|font-size|xx-large"}},"textColor":"sand"} /-->
+				<!-- wp:paragraph {"textColor":"sand","fontSize":"large"} -->
+				<p class="has-sand-color has-text-color has-large-font-size">Solar systems engineered for clarity, performance, and lasting value.</p>
+				<!-- /wp:paragraph -->
+				<!-- wp:buttons -->
+				<div class="wp-block-buttons">
+					<!-- wp:button {"backgroundColor":"sun","textColor":"ink"} -->
+					<div class="wp-block-button"><a class="wp-block-button__link has-ink-color has-sun-background-color has-text-color has-background wp-element-button" href="#latest">Explore projects</a></div>
+					<!-- /wp:button -->
+				</div>
+				<!-- /wp:buttons -->
+			</div>
+			<!-- /wp:group -->
+		</div>
+	</div>
+	<!-- /wp:cover -->
+
+	<!-- wp:group {"anchor":"latest","align":"wide","style":{"spacing":{"padding":{"top":"var:preset|spacing|xl","bottom":"var:preset|spacing|xl"}}},"layout":{"type":"constrained"}} -->
+	<div class="wp-block-group alignwide" id="latest" style="padding-top:var(--wp--preset--spacing--xl);padding-bottom:var(--wp--preset--spacing--xl)">
+		<!-- wp:heading {"fontSize":"x-large"} -->
+		<h2 class="wp-block-heading has-x-large-font-size">Latest work</h2>
+		<!-- /wp:heading -->
+
+		<!-- wp:query {"queryId":2,"query":{"perPage":3,"pages":0,"offset":0,"postType":"post","order":"desc","orderBy":"date","author":"","search":"","exclude":[],"sticky":"","inherit":false},"align":"wide"} -->
+		<div class="wp-block-query alignwide">
+			<!-- wp:post-template {"layout":{"type":"grid","columnCount":3}} -->
+				<!-- wp:group {"className":"solarpro-card","style":{"spacing":{"padding":{"top":"var:preset|spacing|md","right":"var:preset|spacing|md","bottom":"var:preset|spacing|md","left":"var:preset|spacing|md"}}},"layout":{"type":"constrained"}} -->
+				<div class="wp-block-group solarpro-card" style="padding-top:var(--wp--preset--spacing--md);padding-right:var(--wp--preset--spacing--md);padding-bottom:var(--wp--preset--spacing--md);padding-left:var(--wp--preset--spacing--md)">
+					<!-- wp:post-featured-image {"isLink":true,"aspectRatio":"16/10"} /-->
+					<!-- wp:post-title {"isLink":true,"fontSize":"large"} /-->
+					<!-- wp:post-excerpt {"excerptLength":18} /-->
+				</div>
+				<!-- /wp:group -->
+			<!-- /wp:post-template -->
+		</div>
+		<!-- /wp:query -->
+	</div>
+	<!-- /wp:group -->
+</main>
+<!-- /wp:group -->
+
+<!-- wp:template-part {"slug":"footer","tagName":"footer"} /-->

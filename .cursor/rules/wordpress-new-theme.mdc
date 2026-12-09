@@ -1,0 +1,28 @@
+---
+description: Quality bar for new WordPress themes (SOLID, security, performance, multi-server)
+alwaysApply: true
+---
+
+# WordPress new theme — quality bar
+
+Follow `.cursor/NEW_THEME_CREATION_PROMPT.md` Sections B–F when scaffolding or shipping themes.
+
+## Architecture
+- One class/module = one job; thin templates; no god files.
+- `functions.php` ~30 lines: autoload + `Theme::boot()` only.
+- Services implement `Registrable` and register via `Theme` service list.
+- Data → Prepare → Render. Templates: markup only, no SQL/business rules.
+- Prefer block theme (`theme.json` + HTML) unless classic/hybrid is required.
+
+## Security & ops
+- Sanitize in, escape out; nonces + caps; prepared SQL; `ABSPATH` guards.
+- No secrets in repo; no sessions; no runtime theme disk writes.
+- Conditional enqueue; deferred JS; versioned assets; object-cache friendly.
+
+## CSS
+- Design tokens first (`theme.json` + CSS variables). Components consume tokens.
+- No Atomic/Tailwind-style utility kits for one-off values.
+- No hard-coded brand hex/font-family when tokens exist.
+
+## Done when
+Namespaced/WPCS, a11y + i18n, lint/tests green, README covers install/build/add-template.

@@ -1,0 +1,35 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "solarpro/cta-banner",
+	"title": "CTA Banner",
+	"category": "theme",
+	"icon": "megaphone",
+	"description": "A simple call-to-action banner using SolarPro tokens.",
+	"textdomain": "solarpro",
+	"attributes": {
+		"heading": {
+			"type": "string",
+			"default": "Ready to go solar?"
+		},
+		"text": {
+			"type": "string",
+			"default": "Get a clear assessment of your roof, usage, and savings potential."
+		},
+		"buttonLabel": {
+			"type": "string",
+			"default": "Book a consult"
+		},
+		"buttonUrl": {
+			"type": "string",
+			"default": "#"
+		}
+	},
+	"supports": {
+		"align": ["wide", "full"],
+		"html": false
+	},
+	"editorScript": "file:./editor.js",
+	"style": "file:./style.css",
+	"render": "file:./render.php"
+}

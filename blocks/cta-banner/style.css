@@ -1,0 +1,44 @@
+.solarpro-cta-banner {
+	background:
+		linear-gradient(
+			135deg,
+			var(--solarpro-color-ink, #0b1f2a) 0%,
+			var(--solarpro-color-slate, #1f3a4a) 55%,
+			color-mix(in srgb, var(--solarpro-color-sky, #2a7f9e) 70%, #0b1f2a) 100%
+		);
+	color: var(--solarpro-color-sand, #f3efe6);
+	padding: var(--solarpro-space-xl, 4rem) var(--solarpro-space-md, 1.5rem);
+}
+
+.solarpro-cta-banner__inner {
+	max-width: 40rem;
+	margin-inline: auto;
+	text-align: center;
+}
+
+.solarpro-cta-banner__heading {
+	font-family: var(--solarpro-font-display, "Fraunces", serif);
+	font-size: var(--wp--preset--font-size--x-large, 2.25rem);
+	margin: 0 0 var(--solarpro-space-sm, 1rem);
+	color: var(--solarpro-color-sand, #f3efe6);
+}
+
+.solarpro-cta-banner__text {
+	margin: 0 0 var(--solarpro-space-md, 1.5rem);
+	color: color-mix(in srgb, var(--solarpro-color-sand, #f3efe6) 85%, transparent);
+}
+
+.solarpro-cta-banner__button {
+	display: inline-block;
+	background: var(--solarpro-color-sun, #e8a317);
+	color: var(--solarpro-color-ink, #0b1f2a);
+	text-decoration: none;
+	font-weight: 600;
+	padding: 0.75rem 1.25rem;
+	border-radius: var(--solarpro-radius, 0.25rem);
+}
+
+.solarpro-cta-banner__button:hover,
+.solarpro-cta-banner__button:focus-visible {
+	background: var(--solarpro-color-solar, #f5c542);
+}

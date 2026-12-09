@@ -1,0 +1,26 @@
+---
+description: Sophia-G hybrid / section-builder theme layout (do not force on greenfield block themes)
+globs: wp-content/themes/**/inc/modules/**/*
+alwaysApply: false
+---
+
+# Sophia-G–style solid architecture
+
+Use this layout only for classic/hybrid themes with a typed page section builder.
+Do **not** force this tree onto greenfield block themes — use `wordpress-theme-development.mdc`.
+
+## Preferred layout
+```
+inc/modules/     # feature modules (home, contact, sections, …)
+inc/admin/       # admin UI / settings
+inc/post-types/  # only if theme-owned CPTs are explicitly required
+components/      # frontend CSS packs (enqueue by handle)
+template-parts/  # PHP partials
+js/ + css/       # global scripts / tokens
+```
+
+## Section builder rules
+- Typed sections + sanitized post meta — not freeform HTML layouts in the DB
+- Structure (section order) separate from content fields
+- Register new section types via APIs; avoid switchboard growth
+- Registry ≠ render ≠ admin ≠ enqueue
